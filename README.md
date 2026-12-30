@@ -34,7 +34,7 @@
 
 <p align="center">
   <img src="05-intro.png" alt="Made by Qexonus" width="500"><br>
-  <a href="https://github.com">Скачать (Releases)</a> •
-  <a href="https://t.me">Telegram</a> •
-  <a href="https://virustotal.com">VirusTotal</a>
+  <a href="https://github.com/itneonitop/Run-and-Run-and-Run/releases">Скачать (Releases)</a> •
+  <a href="https://t.me/Qexonus_Official">Telegram</a> •
+  <a href="https://www.virustotal.com/gui/file/98a82afc3c32169cd86f5aaed9596b0e79cbe278b938634ab56adb6e59feb6e8">VirusTotal</a>
 </p>
