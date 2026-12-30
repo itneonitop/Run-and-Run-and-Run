@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/cover.png" alt="Run and Run and Run" width="650">
+  <img src="cover.png" alt="Run and Run and Run" width="650">
 </p>
 
 <h1 align="center">Run and Run and Run</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/itneonitop/Run-and-Run-and-Run/releases">
+  <a href="https://github.com">
     <img src="https://shields.io" alt="Скачать">
   </a>
   <a href="https://t.me">
@@ -24,17 +24,17 @@
 
 | Главное меню | Геймплей |
 | :---: | :---: |
-| <img src=".github/assets/01-menu.png" alt="Меню" width="400"> | <img src=".github/assets/02-gameplay.png" alt="Геймплей" width="400"> |
+| <img src="01-menu.png" alt="Меню" width="400"> | <img src="02-gameplay.png" alt="Геймплей" width="400"> |
 
 | Настройки | Экран поражения |
 | :---: | :---: |
-| <img src=".github/assets/03-settings.png" alt="Настройки" width="400"> | <img src=".github/assets/04-loss.png" alt="Проигрыш" width="400"> |
+| <img src="03-settings.png" alt="Настройки" width="400"> | <img src="04-loss.png" alt="Проигрыш" width="400"> |
 
 ---
 
 <p align="center">
-  <img src=".github/assets/05-intro.png" alt="Made by Qexonus" width="500"><br>
-  <a href="https://github.com/itneonitop/Run-and-Run-and-Run/releases">Скачать (Releases)</a> •
+  <img src="05-intro.png" alt="Made by Qexonus" width="500"><br>
+  <a href="https://github.com">Скачать (Releases)</a> •
   <a href="https://t.me">Telegram</a> •
   <a href="https://virustotal.com">VirusTotal</a>
 </p>
