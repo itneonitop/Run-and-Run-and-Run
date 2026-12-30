@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com">
+  <a href="https://github.com/itneonitop/Run-and-Run-and-Run/releases">
     <img src="https://shields.io" alt="Скачать">
   </a>
-  <a href="https://t.me">
+  <a href="https://t.me/Qexonus_Official">
     <img src="https://shields.io" alt="Telegram">
   </a>
-  <a href="https://virustotal.com">
+  <a href="https://www.virustotal.com/gui/file/98a82afc3c32169cd86f5aaed9596b0e79cbe278b938634ab56adb6e59feb6e8">
     <img src="https://shields.io" alt="VirusTotal">
   </a>
 </p>
